@@ -16,7 +16,7 @@ Focus: AI adoption, agent workflows and process automation — Singapore market.
 
 `TypeScript` `Next.js` `Playwright` `Anthropic API`
 
-#### 📊 [Rang AI](https://github.com/robortdog/rang-ai)
+#### 📊 [Rang AI](https://github.com/robortdog/rang-ai) · [live demo →](https://robortdog.github.io/rang-ai/)
 **Do AI assistants recommend your business?** Audits how ChatGPT / Perplexity answer real buyer questions — Singapore home-renovation case study (75 answers). Finding: when buyers state a budget, AI recommends firms whose prices are public.
 
 `Python` `OpenAI Responses API` `LLM extraction`
